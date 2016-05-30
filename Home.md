@@ -1,5 +1,6 @@
 || Carl Bennett || Samuel Godfrey || Kerry Lester || Kienan Leung || Robert Reid ||
-          Welcome to Group 5's AVC Homepage
+
+Welcome to Group 5's AVC Homepage
 
 Progress Logs:
 4/5/16 Lab
